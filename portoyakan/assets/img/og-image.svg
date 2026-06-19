@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Ahmad Fathi Yakan — Portfolio">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <rect x="60" y="60" width="1080" height="510" fill="none" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="80" y="180" font-family="'JetBrains Mono', monospace" font-size="24" fill="#FACC15" letter-spacing="4">PORTFOLIO</text>
+  <text x="80" y="320" font-family="'Space Grotesk', Arial, sans-serif" font-size="92" font-weight="700" fill="#F5F5F5">Ahmad Fathi</text>
+  <text x="80" y="410" font-family="'Space Grotesk', Arial, sans-serif" font-size="92" font-weight="700" fill="#FACC15">Yakan.</text>
+  <text x="80" y="480" font-family="'Inter', Arial, sans-serif" font-size="28" fill="#A1A1AA">Front-End Developer &amp; Web Designer</text>
+  <rect x="80" y="520" width="80" height="4" fill="#FACC15"/>
+</svg>
